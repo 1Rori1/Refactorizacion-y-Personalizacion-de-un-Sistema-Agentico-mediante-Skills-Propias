@@ -1,32 +1,28 @@
 # main.py
+import os
 from skills import DataLoaderSkill, SearchNightlifeSkill
 from agent import NightlifeGuideAgent
 
-import os # Asegúrate de tener este import al inicio del archivo
-
 def main():
-    # Obtiene la ruta absoluta de la carpeta donde está este archivo main.py
-    ruta_base = os.path.dirname(os.path.abspath(__file__))
-    ruta_json = os.path.join(ruta_base, "zonas_mvp.json")
+    # Resolución dinámica de rutas para evitar excepciones en el entorno del Coach
+    root_dir = os.path.dirname(os.path.abspath(__file__))
+    json_absolute_path = os.path.join(root_dir, "zonas_mvp.json")
 
-    # Ingesta controlada del archivo de entrada usando la ruta dinámica
-    io_skill = DataLoaderSkill(file_path=ruta_json)
+    io_skill = DataLoaderSkill(file_path=json_absolute_path)
     raw_data = io_skill.execute()
-    
-    # Configuración de comportamiento y personalización del Agente de IA
+
     custom_behavior = {
         "tone": "Seguro y Sofisticado",
-        "restrictions": ["filtrar_seguridad"]
+        "restrictions": ["filtrar_seguridad"] # Excluye automáticamente los niveles "Medio" del JSON
     }
 
-    # Inicialización e inyección de dependencias en caliente
     agente = NightlifeGuideAgent(name="NightGuide-VIP", behavior_config=custom_behavior)
     agente.register_skill("venue_search", SearchNightlifeSkill(raw_data))
 
-    # Suite de validación de flujos desacoplados
-    print(agente.handle_interaction("Quiero buscar un bar elegante"))
+    # Suite de pruebas con el nuevo set de datos
+    print(agente.handle_interaction("Quiero buscar una discoteca bailable"))
     print("\n" + "-"*60 + "\n")
-    print(agente.handle_interaction("Muestra discotecas disponibles"))
+    print(agente.handle_interaction("Muestra los pubs disponibles"))
 
 if __name__ == "__main__":
     main()
