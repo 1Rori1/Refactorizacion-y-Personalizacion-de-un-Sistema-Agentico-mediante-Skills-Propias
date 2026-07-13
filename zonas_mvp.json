@@ -1,0 +1,58 @@
+[
+  {
+    "name": "Club Elegance",
+    "category": "discoteca",
+    "zone": "Centro Histórico",
+    "description": "Discoteca de alta gama con DJ residente",
+    "safety_level": "Alto"
+  },
+  {
+    "name": "The Sophisticated",
+    "category": "bar",
+    "zone": "Centro Histórico",
+    "description": "Bar de cócteles premium con ambiente sofisticado",
+    "safety_level": "Alto"
+  },
+  {
+    "name": "Midnight Vibes",
+    "category": "discoteca",
+    "zone": "Zona de Diversión",
+    "description": "Discoteca joven y dinámica con música electrónica",
+    "safety_level": "Medio"
+  },
+  {
+    "name": "The Irish Pub",
+    "category": "pub",
+    "zone": "Barrio Antiguo",
+    "description": "Pub tradicional con ambiente acogedor",
+    "safety_level": "Alto"
+  },
+  {
+    "name": "Golden Lounge",
+    "category": "bar",
+    "zone": "Zona Comercial",
+    "description": "Lounge bar con vistas panorámicas",
+    "safety_level": "Alto"
+  },
+  {
+    "name": "La Discoteca",
+    "category": "discoteca",
+    "zone": "Periferia",
+    "description": "Local de fiesta con amplia pista de baile",
+    "safety_level": "Medio"
+  },
+  {
+    "name": "Corner Pub",
+    "category": "pub",
+    "zone": "Barrio Antiguo",
+    "description": "Pub casual para reunirse con amigos",
+    "safety_level": "Medio"
+  },
+  {
+    "name": "Crystal Bar",
+    "category": "bar",
+    "zone": "Centro Histórico",
+    "description": "Bar temático con cócteles creativos",
+    "safety_level": "Alto"
+  }
+]

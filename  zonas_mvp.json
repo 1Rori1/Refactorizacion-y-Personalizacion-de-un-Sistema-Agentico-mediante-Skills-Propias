@@ -1,0 +1,6 @@
+[
+  {"name": "The Neon Tavern", "category": "bar", "zone": "Zona Rosa", "description": "Música acústica y cervezas artesanales.", "safety_level": "Alto"},
+  {"name": "Eclipse Club", "category": "discoteca", "zone": "Centro Histórico", "description": "Pista principal y ritmos electrónicos.", "safety_level": "Medio"},
+  {"name": "Old Timber Pub", "category": "pub", "zone": "Distrito Norte", "description": "Estilo tradicional irlandés y dardos.", "safety_level": "Alto"},
+  {"name": "La Terraza Lounge", "category": "bar", "zone": "Zona Rosa", "description": "Cocteles de autor y vista panorámica.", "safety_level": "Alto"}
+]
